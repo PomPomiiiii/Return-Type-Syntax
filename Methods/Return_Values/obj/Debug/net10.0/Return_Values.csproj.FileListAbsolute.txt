@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\bin\Debug\net10.0\Return_Values.exe
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\bin\Debug\net10.0\Return_Values.deps.json
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\bin\Debug\net10.0\Return_Values.runtimeconfig.json
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\bin\Debug\net10.0\Return_Values.dll
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\bin\Debug\net10.0\Return_Values.pdb
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.dll
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\refint\Return_Values.dll
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.pdb
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\Return_Values.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Methods\Methods\Return_Values\obj\Debug\net10.0\ref\Return_Values.dll
